@@ -37,9 +37,9 @@ The project is implemented using TensorFlow / Keras and designed to run on Googl
 ---
 
 ## 📂 Project Folder Structure
-
 This structure is important for anyone who wants to download and use the project.
 
+```text
 BrainCancerMulti_Classification_CNN/
 │
 ├── BrainCancerMulti_Classification_CNN.ipynb
@@ -65,7 +65,7 @@ BrainCancerMulti_Classification_CNN/
 │   └── model3.h5
 │
 └── README.md
-
+```
 ---
 
 ## 📥 Dataset Requirements
